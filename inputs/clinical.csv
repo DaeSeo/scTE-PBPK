@@ -1,0 +1,15 @@
+drug,source,dose,dose_unit,infusion_h,t_last_day,cmax_ug_ml,auc_ug_h_ml
+cetuximab,Tan2006,50,mg/m2,2.0,21,19.9,795
+cetuximab,Tan2006,100,mg/m2,2.0,21,54.7,2380
+cetuximab,Tan2006,250,mg/m2,2.0,21,158.1,14600
+cetuximab,Tan2006,400,mg/m2,2.0,21,205.0,19000
+cetuximab,Tan2006,500,mg/m2,2.0,21,243.2,30870
+cetuximab,Fracasso2007,50,mg/m2,2.0,21,22.8,858
+cetuximab,Fracasso2007,100,mg/m2,2.0,21,48.5,3038
+cetuximab,Fracasso2007,250,mg/m2,2.0,21,143.43,11812
+cetuximab,Fracasso2007,400,mg/m2,2.0,21,228.9,24620
+cetuximab,Fracasso2007,500,mg/m2,2.0,21,245.6,24740
+trastuzumab,Tokuda1999,1,mg/kg,1.5,22,19.15,1776
+trastuzumab,Tokuda1999,2,mg/kg,1.5,22,43.41,4368
+trastuzumab,Tokuda1999,4,mg/kg,1.5,22,72.46,15240
+trastuzumab,Tokuda1999,8,mg/kg,1.5,22,169.66,37824

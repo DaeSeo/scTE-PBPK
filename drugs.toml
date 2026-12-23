@@ -1,0 +1,103 @@
+[cetuximab]
+target = "EGFR"
+unit = "mg/m2"
+doses = [25, 50, 100, 150, 250, 400, 500]
+K_DEG = 0.73
+K_INT = 0.97
+F_ACCESS = 0.898
+F_ACCESS_lower = 0.6568
+F_ACCESS_upper = 0.6337
+Kd = 5.0
+K_ON = 19.008
+CL_0 = 0.38
+MW = 152000.0
+DOSE = 250.0
+LOADING_DOSE = 400.0
+INFUSION_H = 1.0
+LOADING_INFUSION_H = 2.0
+INTERVAL_DAYS = 7
+
+[trastuzumab]
+target = "ERBB2"
+unit = "mg/kg"
+doses = [0.1, 0.3, 1, 2, 4, 6, 8]
+K_DEG = 1.815085384377813
+K_INT = 1.815085384377813
+F_ACCESS = 1.0
+Kd = 1.9
+K_ON = 14.688
+CL_0 = 0.127
+MW = 148000.0
+DOSE = 6.0
+LOADING_DOSE = 8.0
+INFUSION_H = 0.5
+LOADING_INFUSION_H = 1.5
+INTERVAL_DAYS = 21
+
+[patritumab]
+target = "ERBB3"
+unit = "mg/kg"
+doses = [0.3, 1.0, 3.0, 6.0, 9.0, 14.0, 20.0]
+K_DEG = 16.6
+K_INT = 16.6
+F_ACCESS = 1.0
+Kd = 1.8
+K_ON = 86.4
+CL_0 = 0.571
+MW = 146860
+DOSE = 9.0
+LOADING_DOSE = 9.0
+INFUSION_H = 1.0
+LOADING_INFUSION_H = 1.0
+INTERVAL_DAYS = 14
+
+[emibetuzumab]
+target = "MET"
+unit = "mg"
+doses = [20, 70, 210, 700, 1400, 2000]
+K_DEG = 4.16
+K_INT = 4.16
+F_ACCESS = 1.0
+Kd = 0.1
+K_ON = 86.4
+CL_0 = 0.25
+MW = 144000
+DOSE = 700
+LOADING_DOSE = 700
+INFUSION_H = 1.5
+LOADING_INFUSION_H = 1.5
+INTERVAL_DAYS = 14
+
+[test_mab]
+target = "TEST1"
+unit = "mg/kg"
+doses = [0.1, 1, 3]
+K_DEG = 0.6
+K_INT = 0.9
+F_ACCESS = 0.5
+Kd = 2.5
+K_ON = 20
+CL_0 = 0.2
+MW = 150000
+DOSE = 2
+LOADING_DOSE = 3
+INFUSION_H = 0.5
+LOADING_INFUSION_H = 1.5
+INTERVAL_DAYS = 14
+
+[second_mab]
+target = "EGFR"
+unit = "mg"
+doses = [50, 150, 400]
+K_DEG = 0.73
+K_INT = 0.8
+F_ACCESS = 0.4
+Kd = 1.5
+K_ON = 30
+CL_0 = 0.25
+MW = 148000
+DOSE = 200
+LOADING_DOSE = 400
+INFUSION_H = 1
+LOADING_INFUSION_H = 2
+INTERVAL_DAYS = 14

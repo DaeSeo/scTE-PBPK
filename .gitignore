@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.DS_Store
+results*/
+.ipynb_checkpoints/
+local/
+/data/**/*
+!/data/**/
+!/data/**/.gitkeep

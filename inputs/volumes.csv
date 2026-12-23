@@ -1,0 +1,86 @@
+tissue,cell_type,volume_um3
+heart,cardiomyocytes,22366.1
+heart,fibroblasts,2265.6
+heart,vascular endothelial cells,378.8
+heart,lymphatic endothelial cells,378.8
+heart,pericytes,346.2
+heart,vascular smooth muscle cells,346.2
+heart,adipocytes,378787.9
+heart,macrophages,5208.3
+heart,mesothelial cells,757.6
+heart,epicardial cells,757.6
+heart,schwann cells,2187.6
+kidney,proximal tubule cells,3435.0
+kidney,loop of henle epithelial cells,1100.3
+kidney,distal convoluted tubule cells,1143.2
+kidney,renal connecting tubule cells,1143.2
+kidney,renal collecting duct principal cells,3228.0
+kidney,renal collecting duct intercalated cells,1143.2
+kidney,papillary tip epithelial cells,3578.4
+kidney,podocytes,1102.0
+kidney,fibroblasts,1420.5
+kidney,vascular endothelial cells,378.8
+kidney,lymphatic endothelial cells,378.8
+kidney,pericytes,346.2
+kidney,vascular smooth muscle cells,346.2
+kidney,macrophages,5208.3
+kidney,t-cells,118.6
+kidney,b-cells,118.6
+liver,hepatocytes,4016.8
+liver,cholangiocytes,397.7
+liver,hepatic stellate cells,2367.4
+liver,kupffer cells,3787.9
+liver,macrophages,3787.9
+liver,vascular endothelial cells,378.8
+liver,monocytes,338.0
+liver,nk-cells,236.7
+liver,t-cells,118.6
+lung,alveolar cells type 1,1733.5
+lung,alveolar cells type 2,783.4
+lung,transitional alveolar cells,1121.4
+lung,fibroblasts,1118.5
+lung,vascular endothelial cells,598.8
+lung,lymphatic endothelial cells,598.8
+lung,pericytes,346.2
+lung,vascular smooth muscle cells,346.2
+lung,macrophages,3134.3
+lung,mast cells,1417.2
+lung,t-cells,118.6
+lung,b-cells,118.6
+lung,nk-cells,244.5
+lung,innate lymphoid cells,244.5
+lung,neutrophils,303.0
+lung,respiratory basal cells,500.0
+lung,respiratory ciliated cells,894.2
+lung,respiratory deuterosomal cells,894.2
+lung,respiratory ionocytes,995.5
+lung,respiratory secretory cells,1305.6
+lung,submucosal glandular cells,966.7
+skin,basal keratinocytes,518.8
+skin,suprabasal keratinocytes,776.5
+skin,fibroblasts,2083.3
+skin,melanocytes,1430.0
+skin,vascular endothelial cells,378.8
+skin,lymphatic endothelial cells,378.8
+skin,pericytes,346.2
+skin,vascular smooth muscle cells,346.2
+skin,smooth muscle cells,3078.8
+skin,macrophages,5208.3
+skin,cdcs,1644.7
+skin,cdc,1644.7
+skin,t-cells,118.6
+skin,mast cells,1417.2
+*,t-cells,118.6
+*,b-cells,118.6
+*,nk-cells,244.5
+*,innate lymphoid cells,244.5
+*,plasma cells,757.6
+*,monocytes,338.0
+*,neutrophils,303.0
+*,mast cells,1417.2
+*,cdcs,1644.7
+*,cdc,1644.7
+*,pdcs,1644.7
+*,macrophages,5208.3
+*,erythrocytes,92.7
+*,platelets,8.5
