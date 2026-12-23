@@ -4,6 +4,6 @@ __pycache__/
 results*/
 .ipynb_checkpoints/
 local/
-/data/**/*
-!/data/**/
-!/data/**/.gitkeep
+
+!/data/**/*.zip
+!/data/**/*.parquet
