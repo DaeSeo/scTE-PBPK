@@ -1,0 +1,13 @@
+tissue,cell_type,cells,nCPM,ppm_primary,ppm_lower,ppm_upper
+heart,cardiomyocytes,100,32,2,1,3
+heart,fibroblasts,200,4,2,1,3
+heart,vascular endothelial cells,130,11,2,1,3
+kidney,proximal tubule cells,100,41,3,2,4
+kidney,podocytes,25,6,3,2,4
+liver,hepatocytes,200,29,4,2,6
+liver,cholangiocytes,100,16,4,2,6
+lung,alveolar cells type 1,120,8,1.5,1,2
+lung,alveolar cells type 2,130,48,1.5,1,2
+skin,basal keratinocytes,75,23,6,3,9
+skin,suprabasal keratinocytes,120,36,6,3,9
+skin,fibroblasts,200,3,6,3,9

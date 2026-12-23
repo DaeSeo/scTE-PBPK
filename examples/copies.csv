@@ -1,0 +1,6 @@
+tissue,cell_type,cells,volume_um3,copies_per_cell
+heart,cardiomyocytes,100,22366.1,20000
+heart,fibroblasts,200,2265.6,5000
+skin,basal keratinocytes,75,1100,30000
+skin,suprabasal keratinocytes,120,1450,60000
+skin,fibroblasts,200,2100,4000
